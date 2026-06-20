@@ -1,0 +1,20 @@
+{
+  "name": "macros-meal-prep",
+  "interface": {
+    "displayName": "Macros-based Meal Prep"
+  },
+  "plugins": [
+    {
+      "name": "macros-based-meal-prep",
+      "source": {
+        "source": "local",
+        "path": "./plugins/macros-based-meal-prep"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

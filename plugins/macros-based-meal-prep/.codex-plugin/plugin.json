@@ -1,0 +1,19 @@
+{
+  "name": "macros-based-meal-prep",
+  "version": "0.4.3",
+  "description": "Plan macro-targeted meal preps from grocery-store recipes: scout recipes and weekly deals, analyze ingredient macros, solve portions to hit exact protein/carb/fat targets, keep a library of past plans, and export a live page plus PDFs.",
+  "author": {
+    "name": "Panos"
+  },
+  "license": "MIT",
+  "keywords": ["meal-prep", "macros", "nutrition", "fitness", "grocery", "meal-planning"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Macros-based Meal Prep",
+    "shortDescription": "Macro-targeted meal-prep planning from grocery recipes and deals",
+    "longDescription": "Turn a macro goal into a shoppable multi-day meal prep: scout recipes and weekly offers, analyze ingredient macros from raw weights, solve portions to hit exact protein/carb/fat targets with optional whey and a daily fruit, calibrate to your nutrition tracker, save plans for reuse, and export a live page plus per-meal PDFs.",
+    "developerName": "Panos",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"]
+  }
+}

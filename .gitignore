@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+# runtime data written by the plugin in a user's working folder
+.meal-prep-token-usage.jsonl
+meal-prep-sites.md
+meal-prep-model-prices.md
+meal-plans/

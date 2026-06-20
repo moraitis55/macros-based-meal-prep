@@ -1,0 +1,21 @@
+{
+  "name": "macros-meal-prep",
+  "owner": {
+    "name": "Panos"
+  },
+  "description": "Macro-targeted meal-prep planning: scout grocery recipes and deals, hit exact protein/carb/fat targets, and export shoppable plans.",
+  "plugins": [
+    {
+      "name": "macros-based-meal-prep",
+      "source": "./plugins/macros-based-meal-prep",
+      "description": "Plan macro-targeted meal preps from grocery-store recipes and weekly deals.",
+      "version": "0.4.3",
+      "author": {
+        "name": "Panos"
+      },
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["meal-prep", "macros", "nutrition", "fitness", "grocery"]
+    }
+  ]
+}
